@@ -302,7 +302,7 @@ const getSortedProducts = () => {
 
                     <h4>🟢 Step 2: Subscribe to the Strategy</h4>
                     <ol>
-                      <li>Come back to AlgoBazzar.</li>
+                      <li>Come back to AlgoDukaan.</li>
                       <li>Click the <strong>“Click Here to Subscribe”</strong> button below.</li>
                       <li>You’ll be redirected to Tradetron — just click <strong>“Subscribe”</strong> to confirm.</li>
                     </ol>

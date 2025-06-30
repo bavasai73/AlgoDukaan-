@@ -122,7 +122,7 @@ Please review the FAQ section on AlgoDukaan before placing your order.
 
 🚀 Get Started Now on AlgoDukaan  
 Have a strategy idea? Let us help you automate it with accuracy and speed.  
-🔗 Visit AlgoDukaan.com and submit your requirements today.`,
+🔗 Visit AlgoDukaan.store and submit your requirements today.`,
   },
 ];
 

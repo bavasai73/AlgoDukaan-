@@ -164,7 +164,7 @@ const Navbar = () => {
           onClick={(e) => handleNavClick(e, '/category')}
         >
           <FiGrid className="icon" />
-          <span>Categories</span>
+          <span>Marketplace</span>
         </Link>
         <Link
           to="/cart"
